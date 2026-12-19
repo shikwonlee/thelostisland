@@ -1,7 +1,9 @@
+import coupleCouchImg from '../assets/images/jeolee_couch_recreation_1797685043890.jpg';
+import duetStarlightImg from '../assets/images/jeolee_duet_starlight_1797685036638.jpg';
 import { CutsceneDef, LanguageBalance, MemoryDef } from '../types/game';
 
-export const COUPLE_IMAGE_PATH = '/src/assets/images/jeolee_couch_recreation_1797685043890.jpg';
-export const DUET_IMAGE_PATH = '/src/assets/images/jeolee_duet_starlight_1797685036638.jpg';
+export const COUPLE_IMAGE_PATH = coupleCouchImg;
+export const DUET_IMAGE_PATH = duetStarlightImg;
 
 export const JEOLEE_SONG_TITLE = 'Ikaw at Ako (Sa Ilalim ng Bituin)';
 export const JEOLEE_SONG_LYRICS = [
