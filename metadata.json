@@ -1,0 +1,6 @@
+{
+  "name": "JeoLee: The Lost Adventure",
+  "description": "A portrait 2D match-3 adventure puzzle game inspired by Jeo Ong and Gehlee Danca, featuring 10 chapters, 100 levels, 10 unique bosses, Taglish & English story cutscenes, and character customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
